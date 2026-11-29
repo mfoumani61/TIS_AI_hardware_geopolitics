@@ -165,3 +165,4 @@ Year	Country     Company  	PCW	        FC  TN	    AICP	     FR       	GMS
 
 Abbreviations: 
 PCW:Production_Capacity_Wafers, FC: Fab_Count,	TN: Technology_Node_nm,	AICP: AI_Chip_Production, FR: Foundry_Revenue_USD, GMS: Global_Market_Share
+**Note: the unit of FR is in thousand USD.**
