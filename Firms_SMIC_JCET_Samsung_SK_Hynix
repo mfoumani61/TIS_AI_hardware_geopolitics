@@ -42,7 +42,7 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 **Firm JCET in China**	
 
 Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_Chip_Production	Foundry_Revenue_USD	Global_Market_Share
-1990	China	JCET	101419.3289	3	1539nm	0	       101419.3289	1.02%
+1990	China	JCET	101419.3289	3	1539nm	0	        101419.3289	1.02%
 1991	China	JCET	469762.6659	6	935nm	0	        469762.6659	3.51%
 1992	China	JCET	116334.4517	3	1156nm	0	        116334.4517	0.87%
 1993	China	JCET	48911.19137	2	928nm	0	        48911.19137	0.26%
@@ -64,7 +64,7 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 2009	China	JCET	831986.229	20	21nm	0	        831986.229	2.22%
 2010	China	JCET	432885.2363	11	13nm	0	        432885.2363	1.01%
 2011	China	JCET	1420199.42	21	11nm	0	        1420199.42	3.92%
-2012	China	JCET	816176.7953	12	13nm	0         816176.7953	2.01%
+2012	China	JCET	816176.7953	12	13nm	0          816176.7953	2.01%
 2013	China	JCET	555335.2181	16	11nm	0	        555335.2181	1.28%
 2014	China	JCET	421354.983	3	5.9nm	0	        421354.983	0.97%
 2015	China	JCET	1409479.506	19	6.6nm	0	        1409479.506	3.52%
