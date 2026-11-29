@@ -123,7 +123,7 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 
 **Firm SK Hynix in South Korea**
 
-Year	Country     Company  	PCW	        FC TN	    AICP	   FR       	GMS
+Year	Country     Company  	PCW	        FC  TN	   AICP	    FR      	GMS
 1990	South Korea	SK Hynix	185648.207	1	1863nm	0	        185648.207	1.86%
 1991	South Korea	SK Hynix	131881.1578	3	989nm	0	        131881.1578	0.99%
 1992	South Korea	SK Hynix	232272.2174	5	962nm	0	        232272.2174	1.74%
