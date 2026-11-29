@@ -1,5 +1,5 @@
-# Time-series_AI_hardware_demand_geopolitical_risk
-# Paper Title: A Comparative Time-Series Analysis of AI Hardware Demand Considering Geopolitical Risk in the Asia-Pacific Region: The Case Study of China and South Korea
+# Geopolitics as Institutional Pressure: TIS and Comparative TS on AI Hardware Demand in CN and ROK
+# Paper Title: Geopolitics as Institutional Pressure: Technology Innovation Systems and Comparative Time-Series Analysis on AI Hardware Demand in China and Republic of Korea
 
 ├── README.md
 ├── data/
