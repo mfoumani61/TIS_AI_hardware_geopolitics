@@ -92,11 +92,11 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 1996	South Korea	Samsung	26266.05397	1	308nm	0	       	26266.05397	0.16%
 1997	South Korea	Samsung	659169.8657	4	225nm	0	        659169.8657	2.53%
 1998	South Korea	Samsung	778396.5584	20	277nm	0	       	778396.5584	3.30%
-1999	South Korea	Samsung	442809.9588	2	143nm	0	      442809.9588	2.16%
+1999	South Korea	Samsung	442809.9588	2	143nm	0	       442809.9588	2.16%
 2000	South Korea	Samsung	670528.4371	11	198nm	0	       	670528.4371	2.63%
 2001	South Korea	Samsung	65671.49631	2	167nm	0           65671.49631 0.26%
 2002	South Korea	Samsung	451758.7439	3	93nm	0      		451758.7439	1.91%
-2003	South Korea	Samsung	167363.9062	2	105nm	0	   	   167363.9062 0.56%
+2003	South Korea	Samsung	167363.9062	2	105nm	0	   	    167363.9062 0.56%
 2004	South Korea	Samsung	242855.2674	6	64nm	0	        242855.2674	0.83%
 2005	South Korea	Samsung	1230535.141	26	57nm	0         	1230535.141	4.19%
 2006	South Korea	Samsung	328490.2387	6	31nm	0        	328490.2387	1.07%
