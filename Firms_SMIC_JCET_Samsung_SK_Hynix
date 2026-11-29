@@ -21,8 +21,8 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 2007	China	SMIC	745421.5246	7	44nm	0          	745421.5246	2.12%		
 2008	China	SMIC	1044520.365	12	19nm	0          	1044520.365	3.23%		
 2009	China	SMIC	1293890.556	29	15nm	0         	1293890.556	3.45%		
-2010	China	SMIC	1155353.723	3	16nm	0	          1155353.723	2.70%		
-2011	China	SMIC	1101218.176	16	12nm	0	          1101218.176	3.04%		
+2010	China	SMIC	1155353.723	3	16nm	0	        1155353.723	2.70%		
+2011	China	SMIC	1101218.176	16	12nm	0	        1101218.176	3.04%		
 2012	China	SMIC	1269611.186	14	14nm	0       	1269611.186	3.13%		
 2013	China	SMIC	348274.8982	10	10nm	0	        348274.8982	0.80%		
 2014	China	SMIC	926867.8414	15	6.6nm	0	        926867.8414	2.13%		
