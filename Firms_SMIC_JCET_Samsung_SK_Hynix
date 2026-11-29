@@ -96,7 +96,7 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 2000	South Korea	Samsung	670528.4371	11	198nm	0	       	670528.4371	2.63%
 2001	South Korea	Samsung	65671.49631	2	167nm	0           65671.49631 0.26%
 2002	South Korea	Samsung	451758.7439	3	93nm	0      		451758.7439	1.91%
-2003	South Korea	Samsung	167363.9062	2	105nm	0	   	  167363.9062 0.56%
+2003	South Korea	Samsung	167363.9062	2	105nm	0	   	   167363.9062 0.56%
 2004	South Korea	Samsung	242855.2674	6	64nm	0	        242855.2674	0.83%
 2005	South Korea	Samsung	1230535.141	26	57nm	0         	1230535.141	4.19%
 2006	South Korea	Samsung	328490.2387	6	31nm	0        	328490.2387	1.07%
@@ -125,31 +125,31 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 
 Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_Chip_Production	Foundry_Revenue_USD	Global_Market_Share
 1990	South Korea	SK Hynix	185648.207	1	1863nm	0	        185648.207	1.86%
-1991	South Korea	SK Hynix	131881.1578	3	989nm	0	          131881.1578	0.99%
-1992	South Korea	SK Hynix	232272.2174	5	962nm	0	          232272.2174	1.74%
-1993	South Korea	SK Hynix	580098.0303	9	829nm	0	          580098.0303	3.11%
+1991	South Korea	SK Hynix	131881.1578	3	989nm	0	        131881.1578	0.99%
+1992	South Korea	SK Hynix	232272.2174	5	962nm	0	        232272.2174	1.74%
+1993	South Korea	SK Hynix	580098.0303	9	829nm	0	        580098.0303	3.11%
 1994	South Korea	SK Hynix	503357.8159	14	619nm	0	        503357.8159	3.13%
-1995	South Korea	SK Hynix	637142.4344	4	457nm	0	          637142.4344	3.24%
-1996	South Korea	SK Hynix	505332.7438	7	406nm	0	          505332.7438	3.00%
-1997	South Korea	SK Hynix	682386.4354	21	283nm	0         682386.4354	2.61%
-1998	South Korea	SK Hynix	58344.47382	2	331nm	0	          58344.47382	0.25%
-1999	South Korea	SK Hynix	624453.214	5	225nm	0	          624453.214	3.05%
+1995	South Korea	SK Hynix	637142.4344	4	457nm	0	        637142.4344	3.24%
+1996	South Korea	SK Hynix	505332.7438	7	406nm	0	        505332.7438	3.00%
+1997	South Korea	SK Hynix	682386.4354	21	283nm	0          682386.4354	2.61%
+1998	South Korea	SK Hynix	58344.47382	2	331nm	0	        58344.47382	0.25%
+1999	South Korea	SK Hynix	624453.214	5	225nm	0	        624453.214	3.05%
 2000	South Korea	SK Hynix	446871.6485	12	120nm	0       	446871.6485	1.75%
-2001	South Korea	SK Hynix	1006396.418	7	145nm	0	          1006396.418	3.97%
-2002	South Korea	SK Hynix	535147.5435	7	95nm	0	          535147.5435	2.26%
+2001	South Korea	SK Hynix	1006396.418	7	145nm	0	        1006396.418	3.97%
+2002	South Korea	SK Hynix	535147.5435	7	95nm	0	        535147.5435	2.26%
 2003	South Korea	SK Hynix	1010985.409	31	75nm	0	        1010985.409	3.37%
 2004	South Korea	SK Hynix	810770.2687	13	62nm	0	        810770.2687	2.78%
 2005	South Korea	SK Hynix	490990.6725	15	39nm	0	        490990.6725	1.67%
 2006	South Korea	SK Hynix	477978.6258	14	46nm	0	        477978.6258	1.55%
 2007	South Korea	SK Hynix	1169473.372	22	30nm	0       	1169473.372	3.32%
-2008	South Korea	SK Hynix	993691.9297	3	21nm	0	          993691.9297	3.07%
+2008	South Korea	SK Hynix	993691.9297	3	21nm	0	        993691.9297	3.07%
 2009	South Korea	SK Hynix	644031.5391	3	16nm	0         	644031.5391	1.72%
-2010	South Korea	SK Hynix	475308.4313	6	19nm	0	          475308.4313	1.11%
+2010	South Korea	SK Hynix	475308.4313	6	19nm	0	        475308.4313	1.11%
 2011	South Korea	SK Hynix	978322.4942	20	11nm	0	        978322.4942	2.70%
 2012	South Korea	SK Hynix	1205421.979	18	11nm	0        	1205421.979	2.97%
 2013	South Korea	SK Hynix	719983.8129	20	8.9nm	0	        719983.8129	1.66%
 2014	South Korea	SK Hynix	385912.2312	11	8.9nm	0	        385912.2312	0.89%
-2015	South Korea	SK Hynix	390932.7056	4	7.2nm	0	          390932.7056	0.98%
+2015	South Korea	SK Hynix	390932.7056	4	7.2nm	0	        390932.7056	0.98%
 2016	South Korea	SK Hynix	435584.1483	9	3.8nm	102482.6634	947997.4655	1.11%
 2017	South Korea	SK Hynix	1300957.774	10	4.0nm	144839.4977	2025155.263	1.90%
 2018	South Korea	SK Hynix	1051570.181	9	3.2nm	346835.529	2785747.826	3.15%
