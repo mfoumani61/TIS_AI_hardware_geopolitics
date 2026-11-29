@@ -83,25 +83,25 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 **Firm Samsung in South Korea**
 
 Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_Chip_Production	Foundry_Revenue_USD	Global_Market_Share
-1990	South Korea	Samsung	356955.5631	1	1969nm	0	         	356955.5631	3.59%
-1991	South Korea	Samsung	164529.0265	1	1287nm	0	         	164529.0265	1.23%
-1992	South Korea	Samsung	479926.0896	13	856nm	0	         	479926.0896	3.59%
-1993	South Korea	Samsung	222359.3154	5	897nm	0         		222359.3154	1.19%
-1994	South Korea	Samsung	532024.1574	11	697nm	0	         	532024.1574	3.30%
-1995	South Korea	Samsung	368637.9749	7	344nm	0	         	368637.9749	1.88%
-1996	South Korea	Samsung	26266.05397	1	308nm	0	         	26266.05397	0.16%
-1997	South Korea	Samsung	659169.8657	4	225nm	0	         	  659169.8657	2.53%
-1998	South Korea	Samsung	778396.5584	20	277nm	0	         	778396.5584	3.30%
-1999	South Korea	Samsung	442809.9588	2	143nm	0	         	  442809.9588	2.16%
-2000	South Korea	Samsung	670528.4371	11	198nm	0	         	670528.4371	2.63%
-2001	South Korea	Samsung	65671.49631	2	167nm	0         		65671.49631	0.26%
-2002	South Korea	Samsung	451758.7439	3	93nm	0          		451758.7439	1.91%
-2003	South Korea	Samsung	167363.9062	2	105nm	0	         	  167363.9062	0.56%
-2004	South Korea	Samsung	242855.2674	6	64nm	0	         	  242855.2674	0.83%
+1990	South Korea	Samsung	356955.5631	1	1969nm	0	       	356955.5631	3.59%
+1991	South Korea	Samsung	164529.0265	1	1287nm	0	       	164529.0265	1.23%
+1992	South Korea	Samsung	479926.0896	13	856nm	0	       	479926.0896	3.59%
+1993	South Korea	Samsung	222359.3154	5	897nm	0      		222359.3154	1.19%
+1994	South Korea	Samsung	532024.1574	11	697nm	0	       	532024.1574	3.30%
+1995	South Korea	Samsung	368637.9749	7	344nm	0	       	368637.9749	1.88%
+1996	South Korea	Samsung	26266.05397	1	308nm	0	       	26266.05397	0.16%
+1997	South Korea	Samsung	659169.8657	4	225nm	0	        659169.8657	2.53%
+1998	South Korea	Samsung	778396.5584	20	277nm	0	       	778396.5584	3.30%
+1999	South Korea	Samsung	442809.9588	2	143nm	0	     	  442809.9588	2.16%
+2000	South Korea	Samsung	670528.4371	11	198nm	0	       	670528.4371	2.63%
+2001	South Korea	Samsung	65671.49631	2	167nm	0         65671.49631	0.26%
+2002	South Korea	Samsung	451758.7439	3	93nm	0      		451758.7439	1.91%
+2003	South Korea	Samsung	167363.9062	2	105nm	0	     	  167363.9062	0.56%
+2004	South Korea	Samsung	242855.2674	6	64nm	0	        242855.2674	0.83%
 2005	South Korea	Samsung	1230535.141	26	57nm	0         	1230535.141	4.19%
-2006	South Korea	Samsung	328490.2387	6	31nm	0           	328490.2387	1.07%
-2007	South Korea	Samsung	669435.1726	2	33nm	0           	669435.1726	1.90%
-2008	South Korea	Samsung	744975.0943	8	19nm	0           	744975.0943	2.30%
+2006	South Korea	Samsung	328490.2387	6	31nm	0        	328490.2387	1.07%
+2007	South Korea	Samsung	669435.1726	2	33nm	0        	669435.1726	1.90%
+2008	South Korea	Samsung	744975.0943	8	19nm	0        	744975.0943	2.30%
 2009	South Korea	Samsung	769761.6837	23	16nm	0         	769761.6837	2.05%
 2010	South Korea	Samsung	878370.2015	11	20nm	0         	878370.2015	2.06%
 2011	South Korea	Samsung	1122331.546	30	10nm	0         	1122331.546	3.10%
