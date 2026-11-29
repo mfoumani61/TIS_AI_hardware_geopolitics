@@ -123,7 +123,7 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 
 **Firm SK Hynix in South Korea**
 
-Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_Chip_Production	Foundry_Revenue_USD	Global_Market_Share
+Year	Country     Company  	PCW	        FC TN	    AICP	   FR       	GMS
 1990	South Korea	SK Hynix	185648.207	1	1863nm	0	        185648.207	1.86%
 1991	South Korea	SK Hynix	131881.1578	3	989nm	0	        131881.1578	0.99%
 1992	South Korea	SK Hynix	232272.2174	5	962nm	0	        232272.2174	1.74%
@@ -164,6 +164,4 @@ Year	Country	Company	Production_Capacity_Wafers	Fab_Count	Technology_Node_nm	AI_
 
 
 Abbreviations: 
-GPU: AI_GPU_Demand,
-DC:Data_Center_Count, CP: AI_Compute_Power,	INV: Cloud_AI_Investment,	FLOPS: Training_Compute_FLOPS, MOD: AI_Model_Count, 
-ECL: Export_Control_Level, SAN:	Sanctions_Index, TTL:	Trade_Tension_Level,	DRI: Defense_Related_Index	SSR: Semiconductor_Security_Risk
+PCW:Production_Capacity_Wafers, FC: Fab_Count,	TN: Technology_Node_nm,	AICP: AI_Chip_Production, FR: Foundry_Revenue_USD, GMS: Global_Market_Share
